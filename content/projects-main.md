@@ -8,13 +8,13 @@ A collection of projects I've worked on, showcasing my skills and interests.
 
 ---
 
-## Project Title 1
+## Colored Conventions: A Buried History Mural
 
-**Date:** January 2024 - Present
+**Date:** January 2020 - October 2022
 
 ![Project 1 Screenshot](./images/project1.jpg)
 
-Description of your first project. Explain what it does, the problem it solves, and the technologies used. Replace the image above with your actual project screenshot.
+The first of three mural and public programming collaborations with MuralArts Philadelphia to depict the history of the Colored Conventions in the city where the movement was launched. This first mural depcits the birth of the movement and some of its leading figures, as well as its political and cultural heritage in Black Philadelphian activism today.
 
 **Technologies:** Python, React, PostgreSQL
 
